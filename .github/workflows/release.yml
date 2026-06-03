@@ -31,7 +31,7 @@ jobs:
         run: npm run lint
 
       - name: Build and package
-        run: npm run dist:win
+        run: npm run build && npx electron-builder --win --x64 --publish never
 
       - name: Upload installer to release
         uses: softprops/action-gh-release@v2
