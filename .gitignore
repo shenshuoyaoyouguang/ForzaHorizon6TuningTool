@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+server/data/
+.vs/
+*.log
+.vite/
+.DS_Store
+Thumbs.db
+.omc/
+.codeartsdoer/
+coverage/
